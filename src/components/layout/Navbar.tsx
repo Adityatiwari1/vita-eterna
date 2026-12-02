@@ -22,6 +22,7 @@ export default function Navbar() {
         {/* Brand Logo */}
         <Link
           href="/"
+          aria-label="Vita Eterna home"
           className="flex items-center transition-opacity hover:opacity-90 py-1"
         >
           <Image

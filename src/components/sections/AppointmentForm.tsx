@@ -192,7 +192,7 @@ export default function AppointmentForm() {
                 </label>
                 <input
                   type="text"
-                  id="firstName" name="firstName" autoComplete="given-name"
+                  id="firstName" name="firstName" aria-label="First name" autoComplete="given-name"
                   required
                   value={formData.firstName}
                   onChange={handleChange}
@@ -207,7 +207,7 @@ export default function AppointmentForm() {
                 </label>
                 <input
                   type="text"
-                  id="lastName" name="lastName" autoComplete="family-name"
+                  id="lastName" name="lastName" aria-label="Last name" autoComplete="family-name"
                   value={formData.lastName}
                   onChange={handleChange}
                   placeholder="e.g. Vance"
@@ -221,7 +221,7 @@ export default function AppointmentForm() {
                 </label>
                 <input
                   type="tel"
-                  id="phone" name="phone" autoComplete="tel"
+                  id="phone" name="phone" aria-label="Phone number" autoComplete="tel"
                   required
                   value={formData.phone}
                   onChange={handleChange}
@@ -236,7 +236,7 @@ export default function AppointmentForm() {
                 </label>
                 <input
                   type="email"
-                  id="email" name="email" autoComplete="email"
+                  id="email" name="email" aria-label="Email address" autoComplete="email"
                   required
                   value={formData.email}
                   onChange={handleChange}
@@ -281,7 +281,7 @@ export default function AppointmentForm() {
                 </label>
                 <textarea
                   rows={3}
-                  id="concern" name="concern" autoComplete="off"
+                  id="concern" name="concern" aria-label="Your goals or concerns" autoComplete="off"
                   value={formData.concern}
                   onChange={handleChange}
                   placeholder="Tell us what you would like to achieve or any questions you have for Dr Rishi..."
