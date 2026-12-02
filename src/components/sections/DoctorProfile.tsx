@@ -9,10 +9,10 @@ export default function DoctorProfile() {
         <ScrollReveal from="left" delay={50} className="w-full">
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl shadow-xl border border-dark-blue/10 bg-beige">
             <Image
-              src="/dr-rishi-aesthetic-physician.png"
+              src="/dr-rishi-mangat-aesthetic-physician-kharar.jpg"
               alt="Dr Rishi - Aesthetic Physician & Founder at Vita Eterna"
-              width={1147}
-              height={1372}
+              width={1200}
+              height={1500}
               sizes="(max-width: 640px) 92vw, (max-width: 1024px) 80vw, 540px"
               className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 hover:scale-105"
             />

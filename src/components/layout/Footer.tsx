@@ -18,7 +18,7 @@ export const LAST_UPDATED = { iso: "2026-11-27", label: "27 November 2026" };
 const SITE_URL = "https://vitaeterna.com";
 const shareLinks = [
   { label: "Facebook", href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE_URL)}` },
-  { label: "X", href: `https://twitter.com/intent/tweet?url=${encodeURIComponent(SITE_URL)}&text=${encodeURIComponent("Vita Eterna Aesthetics")}` },
+  { label: "X (Twitter)", href: `https://twitter.com/intent/tweet?url=${encodeURIComponent(SITE_URL)}&text=${encodeURIComponent("Vita Eterna Aesthetics")}` },
   { label: "LinkedIn", href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(SITE_URL)}` },
   { label: "WhatsApp", href: `https://wa.me/?text=${encodeURIComponent(`Vita Eterna Aesthetics ${SITE_URL}`)}` },
 ];
